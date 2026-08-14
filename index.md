@@ -10,9 +10,9 @@ series: Weihnachtszeit 2022-23
 summary: "\"Ich steh an deiner Krippen hier...\" und frage mich, was ich denn mitnehmen soll von diesen vertrauten Weihnachtsbildern. Ein Kind? Ist das wirklich die Antwort, die ich brauche in dieser Welt?"
 source: pfarrplaner
 source_id: "337@www.pfarrplaner.de"
-cover: cover.jpg
+cover: ich-steh-an-deiner-krippen-hier.jpg
 cover_alt: "Titelbild zur Predigt \"Ich steh an deiner Krippen hier\"."
-audio: audio.mp3
+audio: ich-steh-an-deiner-krippen-hier.mp3
 audio_duration: "12:08"
 legacy_id: 337
 events:
